@@ -22,9 +22,11 @@ That's why I never saw God as my loving Father who could love me.
 
 So I searched for it somewhere else. I looked at the men around me who seemed like good fathers, and I tried to receive from them what I needed. But they are weak men too. Their understanding is limited, and so is their capacity to share that kind of love. They have their own battles and weaknesses.
 
-And when I look at my own father, I never had a close, intimate relationship with him. He was addicted to alcohol. We didn't have time playing together. It was awkward. There were some fun moments, I think, but I can't remember us hugging, or holding hands, or playing, or even just walking together. I don't remember any of that.
+My own father is still here. We joke around sometimes, and we laugh together. But we never had that close, intimate fatherly relationship. He used to be addicted to alcohol, and we didn't have time playing together. I can't remember us hugging, or holding hands, or playing, or just walking together. Now that we're grown, it feels a little odd to even try.
 
-That is probably how my upbringing has been, and it has affected me deeply. Now I'm 25, and I find myself looking for a father's love from other men. Sometimes it feels like a selfish desire I'm holding on to. It leaves me feeling alone, lost, very much lost, and helpless.
+But by God's grace, he is now a follower of Christ and no longer struggles with alcohol. I'm thankful for that.
+
+That is probably how my upbringing was, and it has affected me deeply. Now I'm 25, and I find myself looking for a father's love from other men. Sometimes it feels like a selfish desire I'm holding on to. It leaves me feeling alone, lost, very much lost, and helpless.
 
 ## What I'm learning
 
